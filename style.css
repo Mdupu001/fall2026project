@@ -1,0 +1,356 @@
+/*ERROR Missing  ul, li, a style rules to make your site header render like your design*/
+
+/* comment */
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/*-----------------------------------Start Editing here------------------*/
+
+
+body {
+	color:rgb(102,205,170);/*color propety for text*/
+	background-color:black; /*color propety for space*/
+	font-size:12px;
+}
+/*----------------Type-------------------------------*/
+
+
+@font-face{
+	font-family:'Lexend';
+	src:url('Lexend-VariableFont_wght.ttf');
+}
+
+@font-face{
+	font-family:'Playfair';
+	src:url('PlayfairDisplay-VariableFont_wght.ttf');
+}
+
+h1 {
+	color:white;
+	/*background-color:rgb(51, 51, 176);*/
+	font-family:'Playfair',Georgia,sans-serif;
+	font-size:120px;
+	font-weight:bold;
+	text-transform:uppercase; 
+
+}/*ERROR the properties in this h1 rule  and all your type elements below need to match your site name design */
+
+h1 a {
+	color:white;
+	text-decoration:none; 
+}
+
+
+h2 {
+	color:white;
+	/*background-color:rgb(51, 51, 176);*/
+	font-family:'Lexend',Trebuchet MS,Georgia,sans-serif;
+	font-size:100px;
+	font-weight:bold;
+	text-transform:uppercase;
+	text-align: center;
+}
+h3 {
+	color:black;
+	/*background-color:rgb(51, 51, 176);*/
+	font-family:"Lexend", serif;
+	font-size:120px;
+	font-weight:bold;
+	text-transform:uppercase;
+}
+h4 {
+	color:black;
+	/*background-color:rgb(51, 51, 176);*/
+	font-family:"Lexend", serif;
+	font-size:36px;
+	font-weight:normal;
+	text-transform:none
+}
+h5 {
+	color:black;
+	background-color:white;
+	font-family:'Lexend',Georgia,sans-serif;
+	font-size:40px;
+	font-weight:bold;
+	
+}
+h6 {
+	color:darkGreen;
+	background-color:white;
+	font-family:'Playfair',Georgia,sans-serif;
+	font-size:300%;
+	font-weight:bold;
+	text-transform:uppercase;
+}
+p{
+	color:black;
+	/*background-color:rgb(51, 51, 176);*/
+	font-family:'Playfair',Georgia,sans-serif;
+	font-size:36px;
+	font-weight:normal;
+	text-transform:none;
+}
+/*----------End ofType-------------------------------------*/
+
+/*----Header-----------------------------------------------------*/ 
+
+header{
+	color:aquamarine;
+	/*background-color:rgb(51, 51, 176);*/
+	font-family:'Lexend',Georgia,sans-serif;
+	font-size:600%;
+	font-weight:bold;
+	text-transform:uppercase;
+	background-size: 100%;
+	background-position: center center;
+}
+
+#headerhome {
+	background-image: url('Images/LeadingLines1.JPEG');
+	background-size: 100%;
+	background-position: center center;
+}
+
+#headercontact {
+	background-image: url('Images/IMG_9237.jpeg');
+	background-size: 100%;
+	background-position: center center;
+}
+
+#headerphotos {
+	background-image: url('Images/IMG_9193.jpeg');
+	background-size: 100%;
+	background-position: center center;
+}
+
+#headerabout {
+	background-image: url('Images/IMG_9291.jpeg');
+	background-size: 100%;
+	background-position: center center;
+}
+
+body{
+	background-color:white
+}
+
+
+
+.center{
+	text-align: center;
+	margin:0px auto;
+}
+#assignmentSkillCode{
+	width:60%;
+	padding: 3%;
+	margin: 30px 0px;
+	background-color:rgb(51, 51, 176);
+	text-align:right;
+}
+
+
+nav{
+	color:black;
+	background-color:white;
+	font-family:'Lexend',Georgia,sans-serif;
+	font-size:48px;
+	font-weight:normal;
+	text-transform:uppercase;
+	padding: 40px 0px;
+}/*the properties in this h1 rule need to match your site name design */
+
+nav ul {
+	list-style-type: none;
+	text-align:center;
+	margin:0px auto;
+}
+
+nav ul li {
+	display:inline-block;
+	padding: 15px;
+	font-family:'Lexend',Georgia,sans-serif;
+	font-size:60px;
+}
+
+nav ul li a {
+	color:black;
+	text-decoration: normal
+}
+
+o1{color:rgb(115, 17, 120);
+	background-color:rgb(102,205,170);
+	font-family:'Playfair',Georgia,sans-serif;
+	font-size:60px;
+	font-weight:normal;
+	
+}
+d1 {color:rgb(102,205,170);
+	background-color:rgb(139, 0, 63);
+	font-family:'Playfair',Georgia,sans-serif;
+	font-size:48px;
+	font-weight:normal;
+
+}
+
+
+/*---- End of Header----*/ 
+
+/* ---Homepage Section------*/ 
+
+.FlowerCloseups {
+	width:840px;
+	margin:auto;
+	text-align: center 
+}/*ERROR class name does not match HTML, change width value to larger and use text-align: center; instead of display and justify properties to get the image centered */
+
+.CloseupObjects {
+	width:800px;
+	margin:auto;
+	text-align: center 
+}/*ERROR class name does not match HTML, change width value to larger and use text-align: center; instead of display and justify properties to get the image centered */
+
+.YellowFlowerLake{
+	display:flex;
+	justify-content:center;
+	gap:15px;
+}
+.YellowFlowerLake{
+	width:610px;
+	margin:auto;
+	padding: 60px 0px;
+}
+
+
+/*ERROR missing rules to control header and about section needs more definition*/
+
+/*----End of Homepage Section----*/ 
+
+
+/* -----Photopage Section------*/ 
+
+.Pinkclouding {
+	width:800px;
+	margin:auto;
+	text-align:center;
+	padding: 50px 0px; 
+}
+.Snowpuppy {
+	width:600px;
+	margin:auto;
+	text-align:center;
+	padding: 50px 0px;
+}
+
+.Yellowcloud {
+	width:700px;
+	margin:auto;
+	text-align:center;
+}
+
+/* ----- END of Photopage Section------*/ 
+
+
+
+/* ----- ContactSection------*/ 
+
+.Contactcontent {
+	width:0px;
+	margin:auto;
+	align-content: center;
+}
+
+/* ----- END of Contact Section------*/ 
+
+
+/* ----- About Section------*/ 
+
+.AboutContent {
+	width:18px;
+	margin:auto;
+	align-content: left;
+	
+}
+
+
+.Aboutme-row {
+	display: flex;
+	align-self: start;
+	gap: 12px;
+}
+.Aboutme-row p {
+	flex: 1;
+	margin:0;
+}
+
+
+/* ----- End Of About Section------*/ 
+
+/*----Extra Css----*/
+
+table{
+	background-color:rgb(85,181,73);
+	color:white;
+	font-family:'Playfair',Georgia,sans-serif; 
+}
+
+td {
+	padding:10px;
+	border:2px solid white; 
+}
+th {
+	font-family:'Lexend',Georgia,sans-serif;
+} 
+
+form {
+	background-color:rgb(85,181,73);;
+	color:black
+}
+
+	
+	
